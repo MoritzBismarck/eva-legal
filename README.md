@@ -1,6 +1,6 @@
 # eva-legal
 
-Legal documents for the **Eva Regelt** iOS app.
+Legal documents for the **EVA** iOS app.
 
 - [Privacy Policy](./privacy.html) — published at https://moritzbismarck.github.io/eva-legal/privacy.html
 - [Terms of Service](./terms.html) — published at https://moritzbismarck.github.io/eva-legal/terms.html
